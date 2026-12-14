@@ -121,6 +121,32 @@ main {
     margin-bottom: 0.5rem;
 }
 
+/* Selected Measurable Impact */
+.impact-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.impact-list li {
+    position: relative;
+    padding-left: 1rem;
+    margin-bottom: 0.35rem;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.impact-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+}
+
+.impact-list strong {
+    color: var(--text-primary);
+}
+
 /* Skills Section */
 .skills-grid {
     display: grid;
